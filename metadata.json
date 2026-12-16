@@ -1,0 +1,8 @@
+{
+  "name": "Project delta Personal Learning Assistan",
+  "description": "An interactive personal learning assistant and skill-mastery dashboard built with TypeScript and SolidJS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
